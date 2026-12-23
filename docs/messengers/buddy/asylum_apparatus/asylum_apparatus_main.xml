@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main spec="UMAIN/1" id="apparatus" lang="ko">
+  <actions>
+    <action id="body" era="timeless" canon="canon">
+      <effect>철가면을 착용하고 있는 기계이다.</effect>
+      <effect>wings 에너지 충전량에 비례하여 모든 능력치가 상승한다.</effect>
+    </action>
+    <action id="furnace" era="timeless" canon="canon">
+      <effect>불타오르는 심장부를 용광로 문으로 보호한다.</effect>
+      <effect><ref id="judgment-bolt" idx="0"/>을 보관한다.</effect>
+      <effect>압축 보관한 모든 것을 정화시킨다.</effect>
+      <effect>압축 보관한 모든 것을 오염시킨다.</effect>
+      <effect><ref id="judgment-bolt" idx="0"/>을 발사한다.</effect>
+    </action>
+  </actions>
+</main>

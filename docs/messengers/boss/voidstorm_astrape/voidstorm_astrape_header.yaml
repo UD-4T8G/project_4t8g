@@ -1,0 +1,12 @@
+magic: "UHEADER/1"
+
+id: voidstorm_astrape
+kind: equipment
+
+files:
+  main: ./voidstorm_astrape_main.xml
+  source: ./voidstorm_astrape_source.yaml
+
+relations:
+  includes: []
+  imports: []

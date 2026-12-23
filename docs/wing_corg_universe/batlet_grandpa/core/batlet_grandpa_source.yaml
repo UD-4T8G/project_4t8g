@@ -1,0 +1,91 @@
+magic: "UDOC/1"
+
+caster_key: batlet_grandpa
+
+defines:
+  "All rights reserved": hard_max
+  "-All rights reserved": hard_min
+
+groups:
+  "KNJ-BDHWBDEM":
+    - max_hp_change
+    - damage_change
+    - movement_speed_change
+    - attack_speed_change
+    - tick_speed_change
+    - tick_duration_change
+    - projectile_aoe_change
+    - projectile_speed_change
+    - projectile_duration_change
+
+entities:
+  main:
+    values:
+      max_hp_default: "All rights reserved"
+      damage_default: "All rights reserved"
+      movement_speed_default: "All rights reserved"
+      attack_speed_default: "All rights reserved"
+
+applies:
+  wtf1:
+    caster: main
+    targets: [ ally ]
+    dest: hp_current
+    holder: main
+    source: damage_current
+    ratio: "All rights reserved"
+    fixed: true
+
+  wtf2:
+    caster: main
+    targets: [ enemy ]
+    dest: hp_current
+    holder: main
+    source: damage_current
+    ratio: "-All rights reserved"
+    fixed: true
+
+  wtf3:
+    caster: main
+    targets: [ ally ]
+    dest: "KNJ-BDHWBDEM"
+    holder: main
+    source: damage_current
+    ratio: "All rights reserved"
+
+  wtf4:
+    caster: main
+    targets: [ enemy ]
+    dest: "KNJ-BDHWBDEM"
+    holder: main
+    source: damage_current
+    ratio: "-All rights reserved"
+
+places:
+  error:
+    tick_interval_default: 0
+    tick_duration_default: "All rights reserved"
+    tick_factor: "All rights reserved"
+    action: body
+
+actions:
+  body:
+    projectile_aoe_default: 150
+    projectile_duration_default: 0
+    projectile_speed_default: 0
+    tags: [ wtf ]
+    applies:
+      - wtf1
+      - wtf2
+      - wtf3
+      - wtf4
+    on_hit: error
+    on_impact: error
+
+sequences:
+  body_slam:
+    steps:
+      - action: body
+        windup: 0
+        recovery: 0
+        repeat: "All rights reserved"

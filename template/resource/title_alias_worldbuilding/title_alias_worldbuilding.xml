@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  URES/1 — 도메인별 원전·고증 리소스 템플릿
+  - LLM 프롬프트에서 기본 제외, 소개 사이트의 확장 레퍼런스 드로어에 노출
+  - 실작품 배치 시: resource/<domain>/<domain>_<topic>_resource.xml (예: resource/enochic/enochic_enoch_resource.xml)
+  - relative path: template/resource/<subdir>/<file>.xml 기준으로 ../../<group>/<unit_id>/ 대칭 유지
+-->
+<resource spec="URES/1" id="title_alias_worldbuilding" domain="worldbuilding" lang="ko">
+
+  <!-- kind: quote | motif | etymology | source_note | concept -->
+  <item id="topic_anchor_01" kind="quote" status="active">
+    <terms>
+      <term>원어 용어 또는 핵심 모티프</term>
+    </terms>
+    <note>세계관·캐릭터 반영 요약 메모</note>
+    <!-- 긴 원전 인용 및 특수문자 포함 본문은 CDATA로 보호 -->
+    <excerpt citation="문헌명, 장:절 (예: Source Title XX:X)"><![CDATA[원전 발췌 본문을 여기에 넣는다. <, >, &, 따옴표를 그대로 둘 수 있다.]]></excerpt>
+    <links>
+      <maps-to ref="../../characters_template/title_alias/title_alias_main.xml#appearance"/>
+    </links>
+  </item>
+
+  <item id="topic_anchor_02" kind="motif" status="active">
+    <terms>
+      <term>보조 모티프 용어</term>
+    </terms>
+    <note>원문 발췌가 필요 없는 짧은 모티프 기록 (excerpt 생략 가능)</note>
+    <links>
+      <maps-to ref="../../characters_template/title_alias/title_alias_main.xml#lore_sequence_sample"/>
+    </links>
+  </item>
+
+</resource>

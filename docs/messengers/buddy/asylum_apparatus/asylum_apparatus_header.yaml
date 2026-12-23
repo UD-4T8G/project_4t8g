@@ -1,0 +1,12 @@
+magic: "UHEADER/1"
+id: apparatus
+kind: equipment
+
+files: { main: ./apparatus_main.xml, source: ./apparatus_source.yaml }
+relations:
+  includes:
+    - ref: ../judgment-bolt/judgment-bolt_header.yaml
+      role: ammo
+  imports:
+    - ref: ../../story/messengers_story/messengers_story_main.xml#wings
+      mode: summary

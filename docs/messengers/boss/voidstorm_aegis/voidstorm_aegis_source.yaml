@@ -1,0 +1,43 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "voidstorm"
+
+  aliases:
+    - "aegis"
+    - "Ἀμάλθεια"
+    - "ἀετός Διός"
+
+  identity:
+    species: null
+    age: "elderly"
+    gender: "female"
+    role: null
+
+  affiliation:
+    positions:
+      - "messengers"
+    organizations:
+      - "hell"
+
+  states: []
+
+  palette:
+    primary: "#000000"    # 임시: 흑색
+    secondary: "#ffffff"  # 임시: 백색
+    accent: "#800080"     # 임시: 자색
+
+  appearance:
+    leather:
+      base: secondary     # Amalthea 가죽
+    wings:
+      base: primary       # Aetos Dios 날개
+    shield:
+      accent: accent      # 방패 포인트
+
+  traits: []
+  status: "active"
+  custom: {}
+
+# 추후 UDOC/1 추가 시 공용 장비 참조 호환을 위해 caster/holder: self 사용 권장
+combat: null

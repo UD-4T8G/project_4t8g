@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main spec="UMAIN/1" id="stigmata-eyes" lang="ko">
+  <actions>
+    <action id="gaze" era="timeless" canon="canon">
+      <effect>지속적으로 주사해서 적중된 모든 것의 좌표를 조종한다.</effect>
+      <effect>지속적으로 주사해서 적중된 모든 것에 <ref id="judgment-bolt" idx="0"/>을 생성한다.</effect>
+    </action>
+  </actions>
+</main>

@@ -1,0 +1,35 @@
+magic: "UHEADER/1"
+
+id: asylum_buddy
+kind: core
+
+files:
+  main: ./asylum_buddy_main.xml
+  source: ./asylum_buddy_source.yaml
+
+relations:
+  # 연산에 가담하거나 실제 액션 본문을 분리한 유닛 (본문 <ref> 중복 기재 생략)
+  includes:
+    - ref: ../asylum_laazazel/asylum_laazazel_header.yaml
+      role: summon
+    - ref: ../asylum_bagua/asylum_bagua_header.yaml
+      role: delta
+    - ref: ../asylum_stigma_eyes/asylum_stigma_eyes_header.yaml
+      role: equip
+    - ref: ../asylum_apparatus/asylum_apparatus_header.yaml
+      role: equip
+    - ref: ../asylum_judgment_bolt/asylum_judgment_bolt_header.yaml
+      role: equip
+  # 자연어 내부 렌더링 전용
+  imports:
+    - ref: ../../story/messengers_story/messengers_story_main.xml#purgatorium
+      mode: summary
+    - ref: ../../story/messengers_story/messengers_story_main.xml#hell
+      mode: summary
+    - ref: ../../story/messengers_story/messengers_story_main.xml#heaven
+      mode: summary
+    - ref: ../../story/messengers_story/messengers_story_main.xml#wings
+      mode: summary
+    # milky 이관 완료 시 3단계 폴더 깊이에 맞춰 조정
+    - ref: ../../milky/core/milky_header.yaml
+      mode: summary

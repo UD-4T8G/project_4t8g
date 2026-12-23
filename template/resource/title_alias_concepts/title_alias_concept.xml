@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  URES/1 — 비도메인 기획 의도 및 폐기안 기록 템플릿
+  - 기존 *_main.md의 ## concept 섹션을 이관하여 LLM 프롬프트 오염을 방지
+  - URES/1 단일 파서 호환을 위해 <item kind="concept" status="active|discarded|archived"> 규격 사용
+  - 템플릿 경로: resource/title_alias_concepts/ (실작품 공용 서랍은 resource/_concepts/ 등으로 통일 권장)
+  - relative path: template/resource/<subdir>/<file>.xml 기준으로 ../../<group>/<unit_id>/ 대칭 유지
+-->
+<resource spec="URES/1" id="title_alias_concept" domain="concepts" lang="ko">
+
+  <item id="concept_active_sample" kind="concept" status="active">
+    <terms>
+      <term>유지 중인 핵심 기획 키워드</term>
+    </terms>
+    <note>캐릭터 대립 구도, 전술 안티테제, 테마 의도 등 현재 유효한 기획 맥락을 적는다.</note>
+    <links>
+      <maps-to ref="../../characters_template/title_alias/title_alias_main.xml#appearance"/>
+      <maps-to ref="../../characters_template/title_alias/title_alias_source.yaml#sheet.traits"/>
+    </links>
+  </item>
+
+  <item id="concept_discarded_sample" kind="concept" status="discarded">
+    <terms>
+      <term>폐기·무산된 초기 구상 키워드</term>
+    </terms>
+    <note>변경 이력과 폐기 사유를 남겨 재발명이나 설정 혼선을 막는다.</note>
+    <links>
+      <maps-to ref="../../characters_template/title_alias/title_alias_main.xml#action_sample"/>
+    </links>
+  </item>
+
+</resource>

@@ -1,0 +1,20 @@
+magic: "UHEADER/1"
+
+id: asylum_laazazel
+kind: summon
+
+files:
+  main: ./asylum_laazazel_main.xml
+  source: ./asylum_laazazel_source.yaml
+
+relations:
+  # 소유주(asylum_buddy)와의 순환 include 및 장비 중복 소유를 막기 위해 비워 둠
+  includes: []
+  # 자연어 렌더링 전용 (combat·<uses-action> 참조 금지)
+  imports:
+    - ref: ../../story/messengers_story/messengers_story_main.xml#purgatorium
+      mode: summary
+    - ref: ../asylum_buddy/asylum_buddy_header.yaml
+      mode: summary
+    - ref: ../asylum_stigma_eyes/asylum_stigma_eyes_header.yaml
+      mode: summary

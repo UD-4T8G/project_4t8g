@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main spec="UMAIN/1" id="asylum_laazazel" lang="ko">
+
+  <profile>
+    <entry id="body_and_nature" era="timeless" canon="noncanon" kind="profile" order="0">
+      <text><ref id="asylum_laazazel" idx="0"/>은 손과 <ref id="asylum_stigma_eyes" idx="0"/>으로 구성되어 있다.</text>
+      <details>
+        <detail>그들은 목숨을 걸고 <ref id="asylum_buddy" idx="0"/>에게 충성하며, <ref id="asylum_buddy" idx="0"/> 앞에서만 경어체를 사용한다.</detail>
+        <detail>그들은 <ref id="asylum_buddy" idx="0"/>의 머리를 대신하기 때문에 해제되는 족족 <ref id="asylum_buddy" idx="0"/>의 머리가 분리된다.</detail>
+        <detail>그들은 고도의 교양이 있음에도 불구하고 실리를 따지기 때문에 평소에는 평범한 염소처럼 행동한다.</detail>
+      </details>
+    </entry>
+  </profile>
+
+  <scenes>
+    <scene id="lines" era="timeless" canon="noncanon" kind="lines" order="10" render-style="script">
+      <title>lines</title>
+      <blocks>
+        <dialogue id="line_01" speaker="asylum_laazazel" idx="0" show-speaker="auto">
+          <stage-dir><ref id="asylum_buddy" idx="0"/>의 로브를 씹는다.</stage-dir>
+          <speech>메에에!</speech>
+        </dialogue>
+
+        <divider kind="scene-break"/>
+
+        <dialogue id="line_02" speaker="asylum_laazazel" idx="0" show-speaker="auto">
+          <stage-dir>포도주가 된 포도청을 마신다.</stage-dir>
+          <speech>아아아아악!</speech>
+        </dialogue>
+        <narration>염소는 반추동물이기 때문에 포도주 급여 시 미생물 사멸, 알코올 중독, 반추위 과산증, 고창증 위험이 있다.</narration>
+        <narration>포도청 급여 시에도 미생물 사멸 위험이 있지만, <ref id="asylum_laazazel" idx="0"/>은 <ref id="asylum_stigma_eyes" idx="0"/>으로 구성되어 있기 때문에 전혀 문제가 없다.</narration>
+
+        <divider kind="scene-break"/>
+
+        <dialogue id="line_03" speaker="asylum_laazazel" idx="0" show-speaker="auto">
+          <stage-dir>전장으로 뛰어든다.</stage-dir>
+          <speech>아아아아악!</speech>
+        </dialogue>
+
+        <divider kind="scene-break"/>
+
+        <dialogue id="line_04" speaker="asylum_laazazel" idx="0" show-speaker="auto">
+          <stage-dir><ref id="asylum_buddy" idx="0"/> 앞에서 혈서를 쓴다.</stage-dir>
+          <speech>부족한 제가 해 드릴 수 있는 건 이것밖에 없군요.</speech>
+        </dialogue>
+      </blocks>
+    </scene>
+  </scenes>
+
+</main>

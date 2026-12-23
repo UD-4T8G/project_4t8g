@@ -1,0 +1,29 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "asylum"
+
+  aliases:
+    - "laazazel"
+
+  identity:
+    species: null
+    age: null
+    gender: null
+    role: null
+
+  affiliation:
+    positions: []
+    organizations: []
+
+  states: []
+
+  # 구성 요소인 손(흑색)과 적안(적색)은 asylum_stigma_eyes_source.yaml에서 단일 관리
+  palette: {}
+  appearance: {}
+
+  traits: []
+  status: "active"
+  custom: {}
+
+combat: null

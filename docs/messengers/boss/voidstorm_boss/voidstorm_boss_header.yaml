@@ -1,0 +1,20 @@
+magic: "UHEADER/1"
+
+id: voidstorm_boss
+kind: core
+
+files:
+  main: ./voidstorm_boss_main.xml
+  source: ./voidstorm_boss_source.yaml
+
+relations:
+  includes:
+    - ref: ../voidstorm_aegis/voidstorm_aegis_header.yaml
+      role: equip
+    - ref: ../voidstorm_astrape/voidstorm_astrape_header.yaml
+      role: equip
+  imports:
+    - ref: ../../story/messengers_story/messengers_story_main.xml#hell
+      mode: summary
+    - ref: ../../story/messengers_story/messengers_story_main.xml#wings
+      mode: summary

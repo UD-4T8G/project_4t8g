@@ -1,0 +1,42 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "asylum"
+
+  aliases:
+    - "buddy"
+    - "asylum"
+    - "vediovis"
+
+  identity:
+    species: null
+    age: "youth"
+    gender: null
+    role: null
+
+  affiliation:
+    positions:
+      - "messengers"
+    organizations:
+      - "purgatorium"
+
+  states:
+    - "sealed"
+    - "released"
+
+  palette:
+    primary: "#000000"    # 임시: 흑색 (꿀, 산양유)
+
+  appearance:
+    iron_mask: { base: null }
+    robe:      { base: null, accent: null }
+    trousers:  { base: null, accent: null }
+    boots:     { base: null, accent: null }
+    honey:     { base: primary }   # 철가면에서 떨어지는 꿀
+    goat_milk: { base: primary }   # 소매에서 흐르는 산양유 (결손 단면 혈흔 연출 포함)
+
+  traits: []
+  status: "active"
+  custom: {}
+
+combat: null

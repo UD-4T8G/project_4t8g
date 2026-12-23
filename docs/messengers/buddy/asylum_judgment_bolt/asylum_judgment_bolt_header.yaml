@@ -1,0 +1,11 @@
+magic: "UHEADER/1"
+id: judgment-bolt
+kind: equipment
+
+files: { main: ./judgment-bolt_main.xml, source: ./judgment-bolt_source.yaml }
+relations:
+  includes: []
+  imports:
+    # 안광 구성 설명(자연어)만 참조하므로 include가 아닌 import로 단방향 차단
+    - ref: ../stigmata-eyes/stigmata-eyes_header.yaml
+      mode: summary

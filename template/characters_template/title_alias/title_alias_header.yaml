@@ -1,0 +1,38 @@
+# UHEADER/1 — 최소 매니페스트 & 링커 (캐릭터 표는 *_source.yaml의 sheet로 분리)
+# 실작품 배치 시: <world>/<group>/<unit_id>/<unit_id>_header.yaml
+# 템플릿 기준 1:1 불변식: 폴더명(title_alias) == 파일 접두사 == id == main.@id == combat.caster_key
+# 실작품 복사 후에는 characters_template/, title_alias/, 파일 접두사, id를 함께 변경하세요 (^[a-z0-9_-]+$, __ 금지).
+
+magic: "UHEADER/1"
+
+id: title_alias
+# core | variation | equipment | summon | module | story | world | stub
+kind: core
+
+# 같은 유닛 폴더 안의 구성 파일 경로 (module | stub는 main: null 허용)
+files:
+  main: ./title_alias_main.xml
+  source: ./title_alias_source.yaml
+
+relations:
+  # 연산·공유 데이터 링크 (<uses-action>, combat, 델타 모듈 등; base 상속 대체)
+  # 3단계 깊이(<world>/<group>/<unit_id>/) 기준 ../<unit_id>/<unit_id>_header.yaml
+  # includes 대상은 <ref> 용도로 imports에 중복 기재할 필요 없음
+  includes: []
+    # - ref: ../sub_unit_id/sub_unit_id_header.yaml
+    #   role: equip    # equip | summon | ammo | spawn | delta | mechanic | member | variant
+    # - ref: ../shared_module/shared_module_header.yaml
+    #   role: delta
+
+  # 읽기 전용 서사 렌더링 링크 (<ref> 별칭 조회, 요약, #anchor 발췌)
+  # imports 전용 대상은 combat 및 <uses-action>에서 참조 불가
+  # 비유닛·메타 개그 대상은 루트 탈옥 경로(../../../../...) 대신 stub: true 선언
+  # 참고: resource/는 LLM 프롬프트에서 기본 제외되므로 원전 역참조는 resource/*.xml의 <maps-to>를 우선 사용
+  imports: []
+    # - ref: ../../story/story_id/story_id_main.xml#rule_anchor
+    #   mode: summary  # alias | summary | full (기본값: alias)
+    # - ref: ../../resource/<domain>/<domain>_<topic>_resource.xml#topic_anchor_01
+    #   mode: alias
+    # - id: README
+    #   mode: alias
+    #   stub: true

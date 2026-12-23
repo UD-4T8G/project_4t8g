@@ -1,0 +1,10 @@
+magic: "UHEADER/1"
+id: stigmata-eyes
+kind: equipment
+
+files: { main: ./stigmata-eyes_main.xml, source: ./stigmata-eyes_source.yaml }
+relations:
+  includes:
+    - ref: ../judgment-bolt/judgment-bolt_header.yaml
+      role: spawn
+  imports: []

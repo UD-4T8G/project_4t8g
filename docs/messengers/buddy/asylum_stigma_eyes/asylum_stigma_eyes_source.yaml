@@ -1,0 +1,33 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "asylum"
+
+  aliases:
+    - "stigma eyes"
+
+  identity:
+    species: null
+    age: null
+    gender: null
+    role: null
+
+  affiliation:
+    positions: []
+    organizations: []
+
+  states: []
+
+  palette:
+    primary: "#000000"    # 임시: 흑색 (손)
+    accent: "#ff0000"     # 임시: 적색 (적안)
+
+  appearance:
+    hands: { base: primary }   # 성흔안이 박힌 손
+    eyes:  { iris: accent }    # 적안
+
+  traits: []
+  status: "active"
+  custom: {}
+
+combat: null
