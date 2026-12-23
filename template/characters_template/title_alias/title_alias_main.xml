@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  UMAIN/1 — 서사·대사·인라인 태그(<ref>, <seq-ref>, <uses-action>) 혼합 콘텐츠 계층
+  - 기존 ## concept 섹션은 ../../resource/title_alias_concepts/title_alias_concept.xml로 분리됨 (실작품 공용 서랍: resource/_concepts/)
+  - 기존 ## prequel / ## spinoff / ## sequel / ### lines 헤딩은 <scenes> 아래 era·canon·kind 3축 속성으로 통합됨
+  - 색상 정보는 *_source.yaml의 sheet.palette / sheet.appearance에 모으고 본문 색채어는 생략 권장
+  - <ref id="..."/>의 id 속성은 앵커 정의가 아니라 참조(IDREF)이므로 중복 검증에서 제외한다.
+  - 본문과 속성의 &, <, >는 &amp;, &lt;, &gt;로 이스케이프할 것 (장문 원전 발췌는 CDATA)
+  - 이중 밑줄(__)은 링커 네임 맹글링 예약어이므로 id 속성에 사용 금지
+-->
+<main spec="UMAIN/1" id="title_alias" lang="ko">
+
+  <!-- LLM 프롬프트 최상단으로 호이스팅되는 작성·묘사 제약 -->
+  <constraints>
+    <rule id="constraint_sample" scope="depiction">표현·어조·설정 유지 관련 제한 사항을 적는다.</rule>
+  </constraints>
+
+  <!-- 1. 상시 프로필 및 세계관 설정 (기존 ## world-building / ## noncanon 대응, 규칙 문서라면 kind="rule") -->
+  <profile>
+    <entry id="appearance" era="timeless" canon="canon" kind="profile" order="0">
+      <text><ref id="title_alias" idx="0"/>의 핵심 외형 구조와 상징 요소를 색채어 없이 적는다.</text>
+      <details>
+        <detail>세부 설정 문장을 추가한다.</detail>
+      </details>
+    </entry>
+  </profile>
+
+  <!-- 2. 서사용 능력 카드 (수치·로직은 *_source.yaml의 combat 블록에 분리 관리) -->
+  <actions>
+    <!-- combat-ref로 같은 유닛 source.yaml의 combat.actions 키를 선택 연결 -->
+    <!-- 상태 전환 액션은 target-entity / snapshot="refresh-from:<entity_key>" / snapshot-mode="current|default" 선택 지정 -->
+    <!-- 외부 includes 유닛의 액션을 위임 호출할 때는 <uses-action ref="sub_unit_id::action_id" caster="<entity_key>" controller="<entity_key>"/> 사용 -->
+    <action id="action_sample" era="timeless" canon="canon" combat-ref="slash_hit">
+      <effect><ref id="title_alias" idx="0"/>가 수행하는 서사적 효과 설명을 적는다.</effect>
+      <!-- <uses-action ref="sub_unit_id::sub_action" caster="main" controller="main"/> -->
+    </action>
+  </actions>
+
+  <!-- 3. 서사용 절차 시퀀스 (전투 시퀀스는 *_source.yaml의 combat.sequences에 두고 ns="combat"으로 호출) -->
+  <sequences>
+    <sequence id="lore_sequence_sample" era="timeless" canon="canon">
+      <step order="1">첫 번째 서사 절차 또는 의식 단계를 적는다.</step>
+      <step order="2">후속 결과 또는 상태 전환을 적는다.</step>
+    </sequence>
+  </sequences>
+
+  <!-- 4. 장면·대사·지문·시퀀스 호출 (3축 분류: era / canon / kind="episode|lines|cut") -->
+  <scenes>
+    <!-- render-style: script(화자 기본 표시) | novel(화자 기본 숨김) -->
+    <!-- show-speaker: auto(render-style 따름) | true | false -->
+    <scene id="scene_prequel" era="prequel" canon="canon" kind="episode" order="10" render-style="script">
+      <title>프리퀄 장면 제목</title>
+      <blocks>
+        <narration><ref id="title_alias" idx="0"/>가 주변을 살피며 천천히 걸음을 멈췄다.</narration>
+
+        <dialogue id="prequel_t01" speaker="title_alias" idx="0" state="normal" show-speaker="auto">
+          <stage-dir>낮게 숨을 고르며</stage-dir>
+          <speech>대사 본문만 적는다. 바깥 따옴표는 렌더러가 붙인다.</speech>
+          <thought>속마음 본문만 적는다.</thought>
+        </dialogue>
+      </blocks>
+    </scene>
+
+    <scene id="scene_spinoff" era="spinoff" canon="what_if" kind="episode" order="20" render-style="novel">
+      <title>스핀오프 장면 제목</title>
+      <blocks>
+        <narration><ref id="title_alias" idx="0"/>는 평소와 다른 말투로 입을 열었다.</narration>
+
+        <!-- 미등록 일회성 화자·메타 개그는 speaker 생략 + speaker-label 사용 (null 스텁 + 경고 처리) -->
+        <!-- 대사 내 호칭을 유지해야 할 때는 <ref> 내부 텍스트로 표시어 고정 -->
+        <dialogue id="spinoff_t01" speaker-label="미등록 화자" show-speaker="auto">
+          <speech>말투대로 <ref id="title_alias">별도 호칭</ref>이라고 부른다.</speech>
+        </dialogue>
+
+        <divider kind="scene-break"/>
+
+        <!-- 서사 절차 시퀀스 호출 예시 (ns="lore") -->
+        <seq-ref ns="lore" caster="title_alias" seq="lore_sequence_sample" mode="spec"/>
+      </blocks>
+    </scene>
+
+    <scene id="scene_sequel" era="sequel" canon="canon" kind="episode" order="30" render-style="script">
+      <title>시퀄 장면 제목</title>
+      <blocks>
+        <narration><ref id="title_alias" idx="0"/>가 연계기를 전개했다.</narration>
+
+        <!-- *_source.yaml combat.sequences 호출 (ns="combat") -->
+        <!-- mode: spec(정적 명세 펼치기) | sim(가상 타겟 기준 수치 계산) -->
+        <seq-ref ns="combat" caster="title_alias" target="target_id" seq="normal_attack" mode="spec"/>
+        <!-- <seq-ref ns="combat" caster="title_alias" target="target_id" seq="ultimate_zone" mode="sim"/> -->
+      </blocks>
+    </scene>
+  </scenes>
+
+</main>

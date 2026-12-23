@@ -1,4 +1,4 @@
-## non-canon
+## noncanon
 
 * *습득맨은 다른 차원에서 [윙콕 유니버스](../wing_corg_universe/wing_corg_universe_header.md)를 침략한 특수부대이다.*
   - *등장할 때마다 습득한 능력을 망각하는 바람에 깡패들에게 처맞는다.*

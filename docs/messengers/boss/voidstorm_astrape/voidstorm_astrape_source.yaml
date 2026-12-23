@@ -1,0 +1,37 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "voidstorm"
+
+  aliases:
+    - "astrape"
+    - "Ἀστραπή"
+
+  identity:
+    species: null
+    age: null
+    gender: null
+    role: null
+
+  affiliation:
+    positions: []
+    organizations: []
+
+  states: []
+
+  palette:
+    primary: "#000000"  # 임시: 흑색
+    accent: "#800080"   # 임시: 자색
+
+  appearance:
+    storm:
+      base: primary     # 공허 폭풍
+    lightning:
+      accent: accent    # 번개 포인트
+
+  traits: []
+  status: "active"
+  custom: {}
+
+# 추후 UDOC/1 추가 시 공용 장비 참조 호환을 위해 caster/holder: self 사용 권장
+combat: null

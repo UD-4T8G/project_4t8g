@@ -102,7 +102,7 @@ BUKHARI 5057, MUSLIM 1066
 ```
 
 * 거짓 선지자들
-  - spin-off -- 문장
+  - spinoff -- 문장
 * HOSEA 6:6
   - break-time -- "엄격한 제사보다는 느슨한 인애"
 
@@ -267,7 +267,7 @@ The Johannine Comma (1 JOHN 5:7-8, vgᶜˡ)
 ```
 
 * 요한의 콤마
-  - non-canon -- 문장
+  - noncanon -- 문장
 
 ```text
 The Gay Science, § 125

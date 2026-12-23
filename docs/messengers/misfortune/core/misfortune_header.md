@@ -32,6 +32,6 @@ organization: [ hell ]
 
 ## import
 
-* [`messengers`](../../core/canon/messengers_header.md)
-  - [`hell`](../../core/canon/messengers_main.md#hell)
-  - [`wings`](../../core/canon/messengers_main.md#wings)
+* [`messengers`](../../core/canon/messengers_story_header.yaml)
+  - [`hell`](../../core/canon/messengers_story_main.xml#hell)
+  - [`wings`](../../core/canon/messengers_story_main.xml#wings)

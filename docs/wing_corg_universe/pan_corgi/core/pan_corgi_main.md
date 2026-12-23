@@ -1,4 +1,4 @@
-## non-canon
+## noncanon
 
 * *판코기는 판다 무늬를 지닌 거대한 웰시코기처럼 생긴 키메라이다.*
   - *그들은 [빨랫방망이 할아버지](../batlet_grandpa/batlet_grandpa_header.md)와 함께 살지만, 항상 곰으로 오해받는다.*

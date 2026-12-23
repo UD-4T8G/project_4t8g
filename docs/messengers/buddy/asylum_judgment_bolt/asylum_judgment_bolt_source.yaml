@@ -1,0 +1,31 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "asylum"
+
+  aliases:
+    - "judgment bolt"
+
+  identity:
+    species: null
+    age: null
+    gender: null
+    role: null
+
+  affiliation:
+    positions: []
+    organizations: []
+
+  states: []
+
+  palette:
+    primary: "#ff0000"    # 임시: 적색 (불꽃)
+
+  appearance:
+    flame: { base: primary }   # 품고 있는 불꽃
+
+  traits: []
+  status: "active"
+  custom: {}
+
+combat: null

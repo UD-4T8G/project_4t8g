@@ -1,4 +1,4 @@
-## non-canon
+## noncanon
 
 * *윙코기는 윙콕 가족의 엄마이다.*
   - *그녀는 [윙콕 부모](../wing_corg_parents/Wing_Corg_Parents_header.md) 밑에서 자랐으며, 그들을 신경 쓰지 않았다.*

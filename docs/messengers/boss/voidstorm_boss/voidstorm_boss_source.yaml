@@ -1,0 +1,47 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "voidstorm"
+
+  aliases:
+    - "boss"
+    - "*Dyēus Ph₂tḗr"
+
+  identity:
+    species: null
+    age: "midlife"
+    gender: "male"
+    role: null
+
+  affiliation:
+    positions:
+      - "messengers"
+    organizations:
+      - "hell"
+
+  states: []
+
+  palette:
+    primary: "#000000"  # 임시: 흑색
+    accent: "#800080"   # 임시: 자색
+
+  appearance:
+    uniform:
+      base: primary
+      trim: accent
+    trousers:
+      base: primary
+      belt: accent
+    sandalion:
+      base: primary
+      strap: accent
+    body:
+      storm: primary
+    eyes:
+      lightning: accent
+
+  traits: []
+  status: "active"
+  custom: {}
+
+combat: null

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main spec="UMAIN/1" id="asylum_buddy" lang="ko">
+
+  <profile>
+    <entry id="body_and_nature" era="timeless" canon="noncanon" kind="profile" order="0">
+      <text><ref id="asylum_buddy" idx="0"/>는 머리와 손목이 결손되었고, 신체가 용광로의 <ref id="asylum_apparatus" idx="0"/>로 구성되어 있으며, 손에 박힌 <ref id="asylum_stigma_eyes" idx="0"/>이 덧붙여져 있다.</text>
+      <details>
+        <detail>그들은 사명을 경외하여 무거운 성격을 지니고 있지만, 가벼운 성격을 지닌 존재를 위해서 가벼워지기도 한다.</detail>
+        <detail>그들은 선포적인 예사체를 선호하지만, 기도하거나 처음 보는 상대를 달래야 할 때에는 경어체를 사용한다.</detail>
+      </details>
+    </entry>
+
+    <entry id="body_apparatus" era="timeless" canon="noncanon" kind="profile" order="10">
+      <text><ref id="asylum_apparatus" idx="0"/>는 불꽃을 품은 <ref id="asylum_judgment_bolt" idx="0"/>을 철창으로 가두고 있으며, 철가면에서는 꿀을 떨어뜨리고, 소매에서는 산양유가 흐른다.</text>
+      <details>
+        <detail>그들은 손목이 결손된 단면으로 공격할 수 있지만, 흩뿌려진 액체가 혈흔처럼 보여 기괴해진다.</detail>
+        <detail>그들은 젖과 꿀이 흐르는 땅과 다름없기에 purgatorium과 hell을 통틀어 가장 heaven의 <ref id="messengers" idx="0"/>처럼 생겼다.</detail>
+        <detail>망자들이 보기에는 두려운 형상을 띠고 있기 때문에, 망자들을 달래느라 애를 먹곤 한다.</detail>
+        <detail>젖과 꿀은 식용으로 훌륭하기 때문에 <ref id="milky" idx="0"/>가 좋아해서 가끔씩 양동이째로 받아가지만, 그들은 전혀 신경쓰지 않는다.</detail>
+      </details>
+    </entry>
+
+    <entry id="body_stigma_eyes" era="timeless" canon="noncanon" kind="profile" order="20">
+      <text><ref id="asylum_stigma_eyes" idx="0"/>은 어깨 뒤에 2개, 머리 뒤에 2개, 철가면 앞에 2개, 철가면 뒤에 <ref id="asylum_laazazel" idx="0"/> 1개로 구성되어 있다.</text>
+      <details>
+        <detail>그들은 <ref id="asylum_laazazel" idx="0"/>을 혈육처럼 아끼고, <ref id="asylum_laazazel" idx="0"/>이 자신을 위해 희생할 때마다 극도의 고통을 품고 기도한다.</detail>
+      </details>
+    </entry>
+  </profile>
+
+  <actions>
+    <action id="bagua" era="timeless" canon="canon" target-entity="asylum_bagua">
+      <uses-action ref="asylum_bagua::wings_control" caster="asylum_buddy"/>
+    </action>
+
+    <action id="stigma_eyes" era="timeless" canon="canon" target-entity="asylum_stigma_eyes">
+      <effect>어깨 뒤 2개, 머리 뒤 2개, 철가면 앞 2개(총 6개)를 <ref id="asylum_buddy" idx="0"/> 능력치 명의로 운용한다.</effect>
+      <uses-action ref="asylum_stigma_eyes::gaze" caster="asylum_buddy"/>
+    </action>
+
+    <action id="apparatus" era="timeless" canon="canon" target-entity="asylum_apparatus">
+      <uses-action ref="asylum_apparatus::body" caster="asylum_buddy"/>
+      <uses-action ref="asylum_apparatus::furnace" caster="asylum_buddy"/>
+    </action>
+
+    <action id="judgment_bolt" era="timeless" canon="canon" target-entity="asylum_judgment_bolt">
+      <uses-action ref="asylum_judgment_bolt::judgment" caster="asylum_buddy"/>
+      <uses-action ref="asylum_judgment_bolt::formation" caster="asylum_buddy"/>
+      <uses-action ref="asylum_judgment_bolt::execution" caster="asylum_buddy"/>
+    </action>
+
+    <action id="laazazel_release" era="timeless" canon="canon"
+            target-entity="asylum_laazazel"
+            snapshot="refresh-from:asylum_buddy" snapshot-mode="current">
+      <effect>머리 앞의 <ref id="asylum_stigma_eyes" idx="0"/> 두 개를 내려놓고 철가면을 벗으면 머리가 소환수로 변한다. 철가면 뒤 1개는 <ref id="asylum_laazazel" idx="0"/> 스냅샷 능력치 명의로 운용한다.</effect>
+      <uses-action ref="asylum_stigma_eyes::gaze" caster="asylum_laazazel"/>
+    </action>
+
+    <action id="laazazel_seal" era="timeless" canon="canon" target-entity="asylum_laazazel">
+      <effect>소환수가 머리로 변하면 철가면을 착용하고 머리 앞의 <ref id="asylum_stigma_eyes" idx="0"/> 두 개로 잡는다.</effect>
+      <uses-action ref="asylum_apparatus::body" caster="asylum_buddy"/>
+      <uses-action ref="asylum_apparatus::furnace" caster="asylum_buddy"/>
+    </action>
+  </actions>
+
+  <scenes>
+    <scene id="lines" era="timeless" canon="noncanon" kind="lines" order="10" render-style="script">
+      <title>lines</title>
+      <blocks>
+        <dialogue id="line_01" speaker="asylum_buddy" idx="0" show-speaker="auto">
+          <speech>두려워하지 말라. 나는 purgatorium에 큰 기쁨이 될 소식을 전하러 온 <ref id="messengers" idx="0"/>이다.</speech>
+          <stage-dir>한숨 쉰다.</stage-dir>
+          <speech>저도 이렇게 생겨먹어서 서럽다고요... 제발 두려워하지 말아 주세요...</speech>
+        </dialogue>
+
+        <divider kind="scene-break"/>
+
+        <dialogue id="line_02" speaker="asylum_buddy" idx="0" show-speaker="auto">
+          <stage-dir>모든 <ref id="asylum_stigma_eyes" idx="0"/>의 검지를 흔든다.</stage-dir>
+          <speech>너를 위해 해 주고 싶은 건 많지만, 그건 사명에 어긋나는 행위야.</speech>
+        </dialogue>
+
+        <divider kind="scene-break"/>
+
+        <dialogue id="line_03" speaker="asylum_buddy" idx="0" show-speaker="auto">
+          <stage-dir>적군에게 안광을 비춘다.</stage-dir>
+          <speech>어딜 보고 있느냐? 네 상대는 나뿐이다!</speech>
+        </dialogue>
+
+        <divider kind="scene-break"/>
+
+        <dialogue id="line_04" speaker="asylum_buddy" idx="0" show-speaker="auto">
+          <stage-dir>로브를 찢고 재를 뒤집어쓴다.</stage-dir>
+          <speech>제가 사명을 어떻게 버립니까? 오히려 Graven Image인 제가 사명을 마치면 마땅히 버려져야 하지 않겠습니까!</speech>
+        </dialogue>
+      </blocks>
+    </scene>
+  </scenes>
+
+</main>

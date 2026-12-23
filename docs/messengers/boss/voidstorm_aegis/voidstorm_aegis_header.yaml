@@ -1,0 +1,14 @@
+magic: "UHEADER/1"
+
+id: voidstorm_aegis
+kind: equipment
+
+files:
+  main: ./voidstorm_aegis_main.xml
+  source: ./voidstorm_aegis_source.yaml
+
+relations:
+  includes: []
+  imports:
+    - ref: ../../story/messengers_story/messengers_story_main.xml#hell
+      mode: summary

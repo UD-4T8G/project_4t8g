@@ -9,7 +9,7 @@
 ## world-building
 
 * Copper alloy statuette of the god Sarapis Amun Agathodaemon (National Archaeological Museum of Athens 소장)
-  - non-canon
+  - noncanon
 * Agathos Daimon (Syncretism)
   - cornucopia
   - spirit

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main spec="UMAIN/1" id="voidstorm_astrape" lang="ko">
+
+  <profile>
+    <entry id="appearance" era="timeless" canon="noncanon" kind="profile" order="0">
+      <text><ref id="voidstorm_astrape" idx="0"/>는 공허 폭풍을 두르고 있는 번개이다.</text>
+    </entry>
+  </profile>
+
+  <actions>
+    <action id="spear" era="timeless" canon="canon">
+      <effect>피해량은 적군의 모든 권능에 비례한다.</effect>
+      <effect>적군의 방어 여부에 상관없이 전하 유도 및 재결합하여 다시 공격한다.</effect>
+    </action>
+  </actions>
+
+</main>

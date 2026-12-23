@@ -1,4 +1,4 @@
-## non-canon
+## noncanon
 
 * cursing_grandma는 은색 국자, 흑색 가마솥, 흑백색 README를 착용하고 있다.
   - 그녀는 대통령이 자신의 음식점을 방문했다는 사실을 믿지 않기 위해 강해졌다.

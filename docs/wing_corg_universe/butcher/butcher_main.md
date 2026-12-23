@@ -1,4 +1,4 @@
-## non-canon
+## noncanon
 
 * *고깃집 사장은 [윙코기](../wing_corgi/Wing_Corgi_header.md)의 목욕물로 육수를 팔고, 그 살점으로 개고기를 팔아 성공한 악덕 사장이다.*
   - *그는 [윙코기](../wing_corgi/Wing_Corgi_header.md)의 칼 솜씨에 감탄하여 윙고기라는 별명을 붙여줬다.*

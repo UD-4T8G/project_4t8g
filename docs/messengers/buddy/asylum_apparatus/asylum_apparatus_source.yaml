@@ -1,0 +1,31 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "asylum"
+
+  aliases:
+    - "apparatus"
+
+  identity:
+    species: null
+    age: null
+    gender: null
+    role: null
+
+  affiliation:
+    positions: []
+    organizations: []
+
+  states: []
+
+  palette:
+    primary: "#c0c0c0"    # 임시: 은색 (용광로)
+
+  appearance:
+    furnace: { base: primary }   # 은색 용광로 본체
+
+  traits: []
+  status: "active"
+  custom: {}
+
+combat: null

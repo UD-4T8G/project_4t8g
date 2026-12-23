@@ -1,4 +1,4 @@
-## non-canon
+## noncanon
 
 * batlet_grandpa는 황갈색 batlet를 착용하고 있는 모두의 할아버지이다.
   - 그가 엮은 것은 그것이 설령 뽑은 풀이든 동아줄이든 마법이 부여된 editor가 된다.

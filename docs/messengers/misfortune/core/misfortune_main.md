@@ -1,4 +1,4 @@
-## non-canon
+## noncanon
 
 * fortune은 백색 제복과 회색 성벽관, 회색 포인트의 갈색 rota-fortunae, 갈색 cornucopia를 착용하고 있으며, misfortune의 상반신이다.
 * 그녀는 흑색 이음새가 드러날 정도로 신체 곳곳이 깨져 있고, 등 뒤의 rota-fortunae에 속박되어 있으며, 적안이 없는 흑색의 stigmata이 양팔을 대신하고 있다.

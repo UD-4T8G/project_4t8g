@@ -1,4 +1,4 @@
-## non-canon
+## noncanon
 
 * *윙콕 부모는 [윙코기](../wing_corgi/Wing_Corgi_header.md)의 부모이다.*
   - *그들은 [윙코기](../wing_corgi/Wing_Corgi_header.md)를 방치했으나, 윙코기는 신경 쓰지 않았다.*

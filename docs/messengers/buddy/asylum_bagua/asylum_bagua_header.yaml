@@ -1,0 +1,10 @@
+magic: "UHEADER/1"
+id: bagua
+kind: equipment   # 추후 action/module 분리 여부 결정 필요
+
+files: { main: ./bagua_main.xml, source: ./bagua_source.yaml }
+relations:
+  includes: []
+  imports:
+    - ref: ../../story/messengers_story/messengers_story_main.xml#wings
+      mode: summary

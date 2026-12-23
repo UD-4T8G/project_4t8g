@@ -1,0 +1,28 @@
+magic: "USOURCE/1"
+
+sheet:
+  title: "asylum"
+
+  aliases:
+    - "bagua"
+
+  identity:
+    species: null
+    age: null
+    gender: null
+    role: null
+
+  affiliation:
+    positions: []
+    organizations: []
+
+  states: []
+
+  palette: {}
+  appearance: {}
+
+  traits: []
+  status: "active"
+  custom: {}
+
+combat: null

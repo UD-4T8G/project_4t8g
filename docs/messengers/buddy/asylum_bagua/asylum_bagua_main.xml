@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main spec="UMAIN/1" id="bagua" lang="ko">
+  <actions>
+    <action id="wings-control" era="timeless" canon="canon">
+      <effect>팔괘를 통해 wings 능력을 제어한다.</effect>
+      <effect>자신과 주변의 모든 것을 함께 다른 좌표로 이동시킬 수 있는 포털을 소환한다.</effect>
+    </action>
+  </actions>
+</main>

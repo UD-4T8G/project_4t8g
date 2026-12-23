@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main spec="UMAIN/1" id="voidstorm_aegis" lang="ko">
+
+  <profile>
+    <entry id="appearance" era="timeless" canon="noncanon" kind="profile" order="0">
+      <text><ref id="voidstorm_aegis" idx="0"/>는 <ref id="voidstorm_aegis" idx="1"/>의 가죽에 <ref id="voidstorm_aegis" idx="2"/>의 날개를 결합한 원형 방패이다.</text>
+    </entry>
+  </profile>
+
+  <actions>
+    <action id="jetpack" era="timeless" canon="canon">
+      <effect><ref id="voidstorm_aegis" idx="0"/>를 등에 결합하고 <ref id="voidstorm_aegis" idx="2"/>의 날개를 펼쳐 제트팩으로 사용한다.</effect>
+      <effect>비행하면서 주변에 공허 폭풍을 두른다.</effect>
+    </action>
+
+    <action id="shield" era="timeless" canon="canon">
+      <effect><ref id="voidstorm_aegis" idx="0"/>를 등에서 분리하고 <ref id="voidstorm_aegis" idx="2"/>의 날개를 접어 방패로 사용한다.</effect>
+      <effect>피해를 입을 때마다 날개 에너지가 충전된다.</effect>
+      <effect>방어력은 적군의 모든 권능에 비례한다.</effect>
+    </action>
+  </actions>
+
+</main>
